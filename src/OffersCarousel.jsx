@@ -9,75 +9,80 @@ import "swiper/css/navigation";
 
 const carOffers = [
   {
-    name: "Hyundai Creta Electric",
-    price: "₹65,000*",
-    image: "/images/homemodel-creta-electric.avif",
+    name: "Hyundai Creta N Line",
+    price: "₹1,25,000*",
+    image: "/images/homemodel-creta.avif",
+  },
+  {
+    name: "Hyundai Creta",
+    price: "₹1,10,000*",
+    image: "/images/homemodel-creta.avif",
   },
   {
     name: "Hyundai Verna",
-    price: "₹75,000*",
+    price: "₹95,000*",
     image: "/images/home-model-verna.avif",
   },
-    {
-    name: "Hyundai Old Verna",
-    price: "₹95,000*",
-    image: "/images/verna.png",
+  {
+    name: "Hyundai Creta Electric",
+    price: "₹85,000*",
+    image: "/images/homemodel-creta-electric.avif",
   },
   {
-    name: "Hyundai Venue",
-    price: "₹5,000*",
-    image: "/images/homemodel-venue.avif",
+    name: "Hyundai Grand i10 NIOS",
+    price: "₹85,000*",
+    image: "/images/homemodel-nios.avif",
   },
-  
+  {
+    name: "Hyundai Bayon",
+    price: "₹80,000*",
+    image: "/images/bayon-teaser.webp",
+  },
+  {
+    name: "Hyundai Alcazar",
+    price: "₹80,000*",
+    image: "/images/homemodel-alcazar.avif",
+  },
   {
     name: "Hyundai I20",
     price: "₹65,000*",
     image: "/images/homemodel-i20.avif",
   },
-  // {
-  //   name: "Hyundai I20 N Line",
-  //   price: "₹60,000*",
-  //   image: "/images/i20_N_line.png",
-  // },
- 
+  {
+    name: "Hyundai I20 N Line",
+    price: "₹60,000*",
+    image: "/images/i20_N_line.png",
+  },
   {
     name: "Hyundai AURA",
+    price: "₹55,000*",
+    image: "/images/homemodel-aura.avif",
+  },
+  {
+    name: "Hyundai EXTER",
+    price: "₹45,000*",
+    image: "/images/homemodel-exter.avif",
+  },
+  {
+    name: "Hyundai Prime SD",
     price: "₹40,000*",
     image: "/images/homemodel-aura.avif",
   },
   {
-    name: "Hyundai Grand i10 NIOS",
-    price: "75,000*",
+    name: "Hyundai Venue",
+    price: "₹20,000*",
+    image: "/images/homemodel-venue.avif",
+  },
+  {
+    name: "Hyundai Prime HB",
+    price: "₹15,000*",
     image: "/images/homemodel-nios.avif",
-  },
-  {
-    name: "Hyundai Alcazar",
-    price: "₹90,000*",
-    image: "/images/homemodel-alcazar.avif",
-  },
-
-  {
-    name: "Hyundai EXTER",
-    price: "₹50,000*",
-    image: "/images/homemodel-exter.avif",
-  },
-    {
-    name: "Hyundai Old EXTER",
-    price: "₹43,000*",
-    image: "/images/EXTER.png",
   },
   // {
   //   name: "Hyundai TUCSON",
   //   price: "₹25,000*",
   //   image: "/images/Hyundai_Tucson.png",
   // },
-
-    {
-    name: "Hyundai Creta",
-    price: "₹1,15,000*",
-    image: "/images/homemodel-creta.avif",
-  },
- 
 ];
 
 function OffersCarousel() {
